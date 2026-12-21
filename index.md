@@ -14,7 +14,7 @@ title: Summarizing Machine
 
 [Summarizing-Machine (depsekr)](https://summarizing-machine.github.io/depsekr/)
 
-[Summarizing-Machine (chinfrp)](https://summarizing-machine.github.io/depsekrp/)
+[Summarizing-Machine (chinfrp)](https://summarizing-machine.github.io/chinfrp/)
 
 
 
